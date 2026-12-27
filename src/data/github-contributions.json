@@ -1,54 +1,8 @@
 {
-  "updatedAt": "2026-12-26T03:58:38.782Z",
+  "updatedAt": "2026-12-27T03:41:02.677Z",
   "username": "Aayush-Dubey123",
   "totalContributions": 595,
   "weeks": [
-    {
-      "days": [
-        {
-          "date": "2025-12-21",
-          "count": 0,
-          "level": 0,
-          "weekday": 0
-        },
-        {
-          "date": "2025-12-22",
-          "count": 0,
-          "level": 0,
-          "weekday": 1
-        },
-        {
-          "date": "2025-12-23",
-          "count": 0,
-          "level": 0,
-          "weekday": 2
-        },
-        {
-          "date": "2025-12-24",
-          "count": 0,
-          "level": 0,
-          "weekday": 3
-        },
-        {
-          "date": "2025-12-25",
-          "count": 0,
-          "level": 0,
-          "weekday": 4
-        },
-        {
-          "date": "2025-12-26",
-          "count": 1,
-          "level": 1,
-          "weekday": 5
-        },
-        {
-          "date": "2025-12-27",
-          "count": 0,
-          "level": 0,
-          "weekday": 6
-        }
-      ]
-    },
     {
       "days": [
         {
@@ -2440,6 +2394,16 @@
           "weekday": 6
         }
       ]
+    },
+    {
+      "days": [
+        {
+          "date": "2026-12-27",
+          "count": 0,
+          "level": 0,
+          "weekday": 0
+        }
+      ]
     }
   ],
   "months": [
@@ -2447,7 +2411,7 @@
       "name": "Dec",
       "year": 2025,
       "firstDay": "2025-12-01",
-      "totalWeeks": 2
+      "totalWeeks": 1
     },
     {
       "name": "Jan",
@@ -2519,7 +2483,7 @@
       "name": "Dec",
       "year": 2026,
       "firstDay": "2026-12-01",
-      "totalWeeks": 3
+      "totalWeeks": 4
     }
   ]
 }
